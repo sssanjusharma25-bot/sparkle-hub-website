@@ -1,13 +1,21 @@
 import {
+  ServicesSection,
+  AboutSection,
+  PublicSectorSection,
+  EstimateSection,
   QuoteSection,
   CareersSection,
-  EstimatesSection,
 } from "@/home-sections";
 
 export default function Home() {
   return (
     <main>
-      <EstimatesSection />
+      {/* Existing hero slider must remain here */}
+
+      <ServicesSection />
+      <AboutSection />
+      <PublicSectorSection />
+      <EstimateSection />
       <QuoteSection />
       <CareersSection />
     </main>
