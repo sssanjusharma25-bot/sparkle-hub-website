@@ -1,3 +1,15 @@
+import {
+  QuoteSection,
+  CareersSection,
+  EstimatesSection,
+} from "@/home-sections";
+
 export default function Home() {
-  return <main>Sparkle Hub Services</main>;
+  return (
+    <main>
+      <EstimatesSection />
+      <QuoteSection />
+      <CareersSection />
+    </main>
+  );
 }
